@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.com/api?type=waving&color=7dd3fc&height=220&section=header&text=Nizamuddin%20Faiz&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Data%20Science%20Student&descAlignY=55&descSize=18" width="100%"/>
+<img src="./assets/header.svg" alt="Nizamuddin Faiz - Data Science Student" width="100%"/>
 
 <a href="https://github.com/NIZAMUDDIN-FAIZ">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Data+Science+Student;Learning+Python+%26+Java+every+day;Building+with+HTML5%2C+CSS+%26+Node.js;Open+to+Work+Opportunities+%F0%9F%9A%80" alt="Typing SVG" />
@@ -51,7 +51,7 @@ const nizamuddinFaiz = {
 <img src="https://github-readme-stats.vercel.app/api?username=NIZAMUDDIN-FAIZ&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=ffffff&hide_border=false" alt="GitHub Stats" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NIZAMUDDIN-FAIZ&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=ffffff&hide_border=false" alt="Top Languages" height="165"/>
 
-<img src="https://streak-stats.demolab.com?user=NIZAMUDDIN-FAIZ&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=NIZAMUDDIN-FAIZ&theme=nord&border_color=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub Streak"/>
 
 </div>
 
@@ -61,7 +61,7 @@ const nizamuddinFaiz = {
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=NIZAMUDDIN-FAIZ&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies"/>
+<img src="./assets/trophies.svg" alt="Trophies" width="100%"/>
 
 </div>
 
@@ -71,7 +71,7 @@ const nizamuddinFaiz = {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NIZAMUDDIN-FAIZ&theme=react-dark&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
+<img src="./assets/activity-graph.svg" alt="Activity Graph" width="100%"/>
 
 </div>
 
@@ -88,4 +88,4 @@ const nizamuddinFaiz = {
 
 <br/>
 
-<img src="https://capsule-render.com/api?type=waving&color=7dd3fc&height=120&section=footer" width="100%"/>
+<img src="./assets/footer.svg" alt="Footer" width="100%"/>

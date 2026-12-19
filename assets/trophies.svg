@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="898" height="156" viewBox="0 0 898 156" role="img" aria-label="GitHub Trophies for NIZAMUDDIN-FAIZ">
+  <rect width="898" height="156" rx="10" fill="none"/>
+  
+        <g transform="translate(18, 14)">
+          <rect width="132" height="128" rx="8" fill="#161b22" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.2"/>
+          <text x="66" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">Commits</text>
+          <!-- Trophy icon -->
+          <g transform="translate(46, 34)" fill="none" stroke="#81a1c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 6h20v12a10 10 0 0 1-20 0V6z" fill="#81a1c1" fill-opacity="0.16"/>
+            <path d="M10 9H5a3 3 0 0 0 0 6h5M30 9h5a3 3 0 0 1 0 6h-5"/>
+            <path d="M20 28v6M13 34h14"/>
+          </g>
+          <rect x="50" y="78" width="32" height="18" rx="4" fill="#81a1c1" fill-opacity="0.18" stroke="#81a1c1" stroke-width="1"/>
+          <text x="66" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#eceff4">B</text>
+          <text x="66" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9fb3c8">5 total</text>
+        </g>
+      
+        <g transform="translate(164, 14)">
+          <rect width="132" height="128" rx="8" fill="#161b22" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.2"/>
+          <text x="66" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">Repositories</text>
+          <!-- Trophy icon -->
+          <g transform="translate(46, 34)" fill="none" stroke="#8fbcbb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 6h20v12a10 10 0 0 1-20 0V6z" fill="#8fbcbb" fill-opacity="0.16"/>
+            <path d="M10 9H5a3 3 0 0 0 0 6h5M30 9h5a3 3 0 0 1 0 6h-5"/>
+            <path d="M20 28v6M13 34h14"/>
+          </g>
+          <rect x="50" y="78" width="32" height="18" rx="4" fill="#8fbcbb" fill-opacity="0.18" stroke="#8fbcbb" stroke-width="1"/>
+          <text x="66" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#eceff4">A</text>
+          <text x="66" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9fb3c8">3 public</text>
+        </g>
+      
+        <g transform="translate(310, 14)">
+          <rect width="132" height="128" rx="8" fill="#161b22" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.2"/>
+          <text x="66" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">Stars</text>
+          <!-- Trophy icon -->
+          <g transform="translate(46, 34)" fill="none" stroke="#81a1c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 6h20v12a10 10 0 0 1-20 0V6z" fill="#81a1c1" fill-opacity="0.16"/>
+            <path d="M10 9H5a3 3 0 0 0 0 6h5M30 9h5a3 3 0 0 1 0 6h-5"/>
+            <path d="M20 28v6M13 34h14"/>
+          </g>
+          <rect x="50" y="78" width="32" height="18" rx="4" fill="#81a1c1" fill-opacity="0.18" stroke="#81a1c1" stroke-width="1"/>
+          <text x="66" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#eceff4">B</text>
+          <text x="66" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9fb3c8">1 earned</text>
+        </g>
+      
+        <g transform="translate(456, 14)">
+          <rect width="132" height="128" rx="8" fill="#161b22" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.2"/>
+          <text x="66" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">Followers</text>
+          <!-- Trophy icon -->
+          <g transform="translate(46, 34)" fill="none" stroke="#81a1c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 6h20v12a10 10 0 0 1-20 0V6z" fill="#81a1c1" fill-opacity="0.16"/>
+            <path d="M10 9H5a3 3 0 0 0 0 6h5M30 9h5a3 3 0 0 1 0 6h-5"/>
+            <path d="M20 28v6M13 34h14"/>
+          </g>
+          <rect x="50" y="78" width="32" height="18" rx="4" fill="#81a1c1" fill-opacity="0.18" stroke="#81a1c1" stroke-width="1"/>
+          <text x="66" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#eceff4">B</text>
+          <text x="66" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9fb3c8">3 followers</text>
+        </g>
+      
+        <g transform="translate(602, 14)">
+          <rect width="132" height="128" rx="8" fill="#161b22" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.2"/>
+          <text x="66" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">Languages</text>
+          <!-- Trophy icon -->
+          <g transform="translate(46, 34)" fill="none" stroke="#8fbcbb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 6h20v12a10 10 0 0 1-20 0V6z" fill="#8fbcbb" fill-opacity="0.16"/>
+            <path d="M10 9H5a3 3 0 0 0 0 6h5M30 9h5a3 3 0 0 1 0 6h-5"/>
+            <path d="M20 28v6M13 34h14"/>
+          </g>
+          <rect x="50" y="78" width="32" height="18" rx="4" fill="#8fbcbb" fill-opacity="0.18" stroke="#8fbcbb" stroke-width="1"/>
+          <text x="66" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#eceff4">A</text>
+          <text x="66" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9fb3c8">2 used</text>
+        </g>
+      
+        <g transform="translate(748, 14)">
+          <rect width="132" height="128" rx="8" fill="#161b22" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="1.2"/>
+          <text x="66" y="24" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#7dd3fc">Experience</text>
+          <!-- Trophy icon -->
+          <g transform="translate(46, 34)" fill="none" stroke="#8fbcbb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 6h20v12a10 10 0 0 1-20 0V6z" fill="#8fbcbb" fill-opacity="0.16"/>
+            <path d="M10 9H5a3 3 0 0 0 0 6h5M30 9h5a3 3 0 0 1 0 6h-5"/>
+            <path d="M20 28v6M13 34h14"/>
+          </g>
+          <rect x="50" y="78" width="32" height="18" rx="4" fill="#8fbcbb" fill-opacity="0.18" stroke="#8fbcbb" stroke-width="1"/>
+          <text x="66" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#eceff4">A</text>
+          <text x="66" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#9fb3c8">Since 2025</text>
+        </g>
+      
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="ftr-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,120 L1200,120 L1200,44 Q940,4 660,46 T160,38 Q70,28 0,48 Z" fill="url(#ftr-grad)" opacity="0.35"/>
+  <path d="M0,120 L1200,120 L1200,62 Q920,18 620,62 T140,54 Q60,46 0,66 Z" fill="url(#ftr-grad)"/>
+</svg>
